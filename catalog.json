@@ -8,6 +8,10 @@
     }
   ],
   "train_descriptions": {
-    "charts": "Aplicações disponíveis"
+    "stable": "Aplicações estáveis",
+    "incubator": "Em desenvolvimento/testes",
+    "deprecated": "Antigos ou descontinuados",
+    "library": "Recursos compartilhados",
+    "non-free": "Licença não livre"
   }
 }
