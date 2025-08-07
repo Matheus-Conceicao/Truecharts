@@ -1,9 +1,9 @@
 {
-  "name": "SelfHostedJawn",
+  "name": "Truecharts",
   "description": "Catálogo não oficial com Helm Charts para TrueNAS SCALE",
   "maintainers": [
     {
-      "name": "SelfHostedJawn",
+      "name": "Matheus Conceicao",
       "email": "email@exemplo.com"
     }
   ],
