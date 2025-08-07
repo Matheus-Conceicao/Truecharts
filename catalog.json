@@ -1,17 +1,36 @@
 {
+  "trains": {
+    "charts": {
+      "name": "Aplicações disponíveis",
+      "description": "Aplicações disponíveis no catálogo charts"
+    },
+    "stable": {
+      "name": "Stable",
+      "description": "Versão estável"
+    },
+    "incubator": {
+      "name": "Incubator",
+      "description": "Versões de teste"
+    },
+    "deprecated": {
+      "name": "Deprecated",
+      "description": "Versões obsoletas"
+    },
+    "library": {
+      "name": "Library",
+      "description": "Biblioteca base"
+    },
+    "non-free": {
+      "name": "Non-free",
+      "description": "Softwares proprietários"
+    }
+  },
   "name": "Truecharts",
   "description": "Catálogo não oficial com Helm Charts para TrueNAS SCALE",
   "maintainers": [
     {
       "name": "Matheus Conceicao",
-      "email": "matheussilva23c@gmail.com"
+      "email": "email@exemplo.com"
     }
-  ],
-  "train_descriptions": {
-    "stable": "Aplicações estáveis",
-    "incubator": "Em desenvolvimento/testes",
-    "deprecated": "Antigos ou descontinuados",
-    "library": "Recursos compartilhados",
-    "non-free": "Licença não livre"
-  }
+  ]
 }
