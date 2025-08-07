@@ -1,0 +1,13 @@
+{
+  "name": "SelfHostedJawn",
+  "description": "Catálogo não oficial com Helm Charts para TrueNAS SCALE",
+  "maintainers": [
+    {
+      "name": "SelfHostedJawn",
+      "email": "email@exemplo.com"
+    }
+  ],
+  "train_descriptions": {
+    "charts": "Aplicações disponíveis"
+  }
+}
